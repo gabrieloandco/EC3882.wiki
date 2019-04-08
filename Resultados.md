@@ -1,0 +1,1 @@
+Imagenes con resultados.
