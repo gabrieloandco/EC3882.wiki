@@ -1,0 +1,7 @@
+   Para desarrollar un Osciloscopio digital se deben tener en cuenta varias etapas para la correcta y ordenada implementación del mismo. Estas parten de la adquisición de la señal Analógica, generada por un circuito generador de funciones que cuenta con amplificadores, buffers, filtros para trabajar en un ancho de banda adecuado para la frecuencia indicada en el proyecto, filtro antialiasing, etapa de conversión bipolar/unipolar y etapa de ganancia.
+
+   Una vez se tenga la señal generada esta debe entrar a la tarjeta de desarrollo DEMOQE128, en la cual se programan los distintos parámetros indicados en el proyecto como los tiempos de muestreo, frecuencia de la señal, así como la conversión de la señal analógica a digital. Lo anteriormente mencionado se realiza con el software mencionado anteriormente.
+
+   Una vez hecho esto se debe enviar a la computadora para poder visualizarlo de una manera más cómoda para el usuario por lo que será necesario adecuar el protocolo de comunicación serial (RS232) según lo que se vaya a enviar. Ya que la señal del osciloscopio generada es de 12 bits y la tarjeta de desarrollo es de 8 bits se debe fraccionar el envío de la señal sin afectar los resultados de la misma y evitando el retraso de la misma.
+
+   Una vez en la computadora se utilizará un software gráfico desarrollado en python para realizar la interfaz de usuario y así poder observar el comportamiento de la señal en el Osciloscopio Digital.
