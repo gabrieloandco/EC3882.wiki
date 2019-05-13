@@ -1,0 +1,1 @@
+El protocolo funciona de la siguiente manera:
