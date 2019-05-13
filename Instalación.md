@@ -5,3 +5,5 @@ Para usar el software realizar lo siguiente:
 * Instalar python y python-tk: `sudo apt-get install python python-tk`
 
 * Instalar los paquetes necesarios con pip: `pip install -r requirements.txt`
+
+Para correr el Software realizar: `sudo interfaz_vectorized`
