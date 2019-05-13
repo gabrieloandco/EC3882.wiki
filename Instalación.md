@@ -6,4 +6,4 @@ Para usar el software realizar lo siguiente:
 
 * Instalar los paquetes necesarios con pip: `pip install -r requirements.txt`
 
-Para correr el Software realizar: `sudo interfaz_vectorized`
+Para correr el Software realizar: `sudo python interfaz_vectorized`
